@@ -1,0 +1,5 @@
+{
+  "$schema": "https://turbo.build/schema.json",
+  "remoteCache": { "enabled": true, "apiUrl": "https://g0053.me" },
+  "tasks": { "build": { "outputs": ["dist/**"] } }
+}

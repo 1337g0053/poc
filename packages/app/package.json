@@ -1,0 +1,7 @@
+{
+  "name": "app",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "mkdir -p dist && touch ../../SCRIPT_RAN.marker && echo hi > dist/out.txt"
+  }
+}
